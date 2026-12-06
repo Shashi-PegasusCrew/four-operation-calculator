@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four-Operation Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="calc-container">
+    <header class="calc-header">
+      <h1>Four-Operation Calculator</h1>
+      <p class="subtitle">Enter two numbers and choose an operation.</p>
+    </header>
+
+    <section class="calc-card" aria-label="Calculator">
+      <div class="inputs-grid">
+        <div class="field">
+          <label for="a">First number</label>
+          <input
+            id="a"
+            type="number"
+            step="any"
+            placeholder="e.g. 10"
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="field">
+          <label for="b">Second number</label>
+          <input
+            id="b"
+            type="number"
+            step="any"
+            placeholder="e.g. 5"
+            autocomplete="off"
+          >
+        </div>
+      </div>
+
+      <div id="operations" class="operations-grid" role="group" aria-label="Operations">
+        <button type="button" class="op-btn" data-op="+">Add (+)</button>
+        <button type="button" class="op-btn" data-op="-">Subtract (-)</button>
+        <button type="button" class="op-btn" data-op="*">Multiply (*)</button>
+        <button type="button" class="op-btn" data-op="/">Divide (/)</button>
+      </div>
+
+      <div class="result-box" aria-live="polite">
+        <p id="expression" class="result-expression">Result</p>
+        <p id="result" class="result-value" role="status">Waiting for input</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
